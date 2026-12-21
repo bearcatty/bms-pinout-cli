@@ -1,0 +1,34 @@
+{
+  "name": "bms-pinout-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and dataset for solar hybrid inverter and LiFePO4 battery RJ45 CAN/RS485 BMS pinouts and pairings.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data": "./data/bms-pinouts.json"
+  },
+  "bin": {
+    "bms-pinout": "./bin/bms-pinout.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "keywords": [
+    "bms",
+    "rj45",
+    "pinout",
+    "canbus",
+    "rs485",
+    "lifepo4",
+    "solar",
+    "inverter",
+    "deye",
+    "pylontech",
+    "victron"
+  ]
+}

@@ -1,0 +1,2374 @@
+{
+  "inverters": [
+    {
+      "slug": "deye-sun-5k-sg03lp1",
+      "brand": "Deye",
+      "model": "SUN-5K-SG03LP1",
+      "fullName": "Deye SUN-5K-SG03LP1",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 120,
+      "maxDischargeA": 120,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Alt)",
+        "8": "RS485-B (Alt)"
+      },
+      "bmsCodeNote": "Battery Setting -> Lithium -> Lithium Mode 00 (Pylontech / Deye / Pytes / Seplos CAN 500kbps); Mode 12 for RS485.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 5K",
+        "SUN-5K-SG03LP1-EU",
+        "Sunsynk 5K ECCO"
+      ]
+    },
+    {
+      "slug": "deye-sun-6k-sg05lp1",
+      "brand": "Deye",
+      "model": "SUN-6K-SG05LP1",
+      "fullName": "Deye SUN-6K-SG05LP1",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 6,
+      "maxChargeA": 135,
+      "maxDischargeA": 135,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Alt)",
+        "8": "RS485-B (Alt)"
+      },
+      "bmsCodeNote": "Battery Setting -> Lithium -> Lithium Mode 00 (CAN 500kbps). Use dedicated BMS RJ45 port (not Parallel or Meter485).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 6K SG05",
+        "SUN-6K-SG05LP1-EU"
+      ]
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1",
+      "brand": "Deye",
+      "model": "SUN-8K-SG01LP1",
+      "fullName": "Deye SUN-8K-SG01LP1",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 8,
+      "maxChargeA": 190,
+      "maxDischargeA": 190,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Alt)",
+        "8": "RS485-B (Alt)"
+      },
+      "bmsCodeNote": "Lithium Mode 00 (Standard CAN: Pylontech, Deye, Seplos, Dyness). Ensure battery bank handles 190A or cap Batt Max Charge/Discharge A.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 8K",
+        "SUN-8K-SG01LP1-EU",
+        "SUN-8K-SG01LP1-US"
+      ]
+    },
+    {
+      "slug": "deye-sun-12k-sg04lp3",
+      "brand": "Deye",
+      "model": "SUN-12K-SG04LP3",
+      "fullName": "Deye SUN-12K-SG04LP3",
+      "voltageClass": "LV 48V",
+      "phases": "3P",
+      "ratedPowerKw": 12,
+      "maxChargeA": 240,
+      "maxDischargeA": 240,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Alt)",
+        "8": "RS485-B (Alt)"
+      },
+      "bmsCodeNote": "Lithium Mode 00 (CAN 500kbps). Three-phase 48V unit capable of 240A battery draw-requires at least 2x-3x 100Ah packs in parallel.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 12K 3-Phase",
+        "SUN-12K-SG04LP3-EU"
+      ]
+    },
+    {
+      "slug": "deye-sun-16k-sg01lp1",
+      "brand": "Deye",
+      "model": "SUN-16K-SG01LP1",
+      "fullName": "Deye SUN-16K-SG01LP1",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 16,
+      "maxChargeA": 290,
+      "maxDischargeA": 290,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Alt)",
+        "8": "RS485-B (Alt)"
+      },
+      "bmsCodeNote": "Lithium Mode 00 (CAN). High-current 290A DC bus-dual 70mm² battery cables and >=15-20 kWh LV bank recommended.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 16K",
+        "SUN-16K-SG01LP1-EU"
+      ]
+    },
+    {
+      "slug": "deye-sun-10k-sg01hp3",
+      "brand": "Deye",
+      "model": "SUN-10K-SG01HP3",
+      "fullName": "Deye SUN-10K-SG01HP3",
+      "voltageClass": "HV 160-700V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 37,
+      "maxDischargeA": 37,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "HV Lithium Mode 00 (Deye BOS-G / Pylontech Force H2 / Dyness Tower / BYD HVS via custom cable).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 10K HV",
+        "SUN-10K-SG01HP3-EU-AM2"
+      ]
+    },
+    {
+      "slug": "deye-sun-20k-sg01hp3",
+      "brand": "Deye",
+      "model": "SUN-20K-SG01HP3",
+      "fullName": "Deye SUN-20K-SG01HP3",
+      "voltageClass": "HV 160-700V",
+      "phases": "3P",
+      "ratedPowerKw": 20,
+      "maxChargeA": 74,
+      "maxDischargeA": 74,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND (37A+37A dual port)",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "HV Lithium Mode 00. Dual independent 37A battery inputs (74A combined) with BMS1 / BMS2 RJ45 ports.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye 20K HV",
+        "SUN-20K-SG01HP3-EU-AM2"
+      ]
+    },
+    {
+      "slug": "growatt-spf-5000-es",
+      "brand": "Growatt",
+      "model": "SPF 5000 ES",
+      "fullName": "Growatt SPF 5000 ES",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 80,
+      "maxDischargeA": 100,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND (BMS port)",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "Program 05 = Li, then Program 36 = L52 (Pylontech/EG4/Growatt CAN) or L01-L04 (RS485).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Growatt 5000ES",
+        "SPF5000ES"
+      ]
+    },
+    {
+      "slug": "growatt-sph-5000tl-bl-up",
+      "brand": "Growatt",
+      "model": "SPH 5000TL BL-UP",
+      "fullName": "Growatt SPH 5000TL BL-UP",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 95,
+      "maxDischargeA": 95,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "LCD Battery Type = Lithium (Protocol L52 for CAN Pylontech/Growatt ARK LV, or L51 for RS485).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Growatt SPH5000",
+        "SPH 5000TL-BL-UP"
+      ]
+    },
+    {
+      "slug": "growatt-sph-10000tl3-bh-up",
+      "brand": "Growatt",
+      "model": "SPH 10000TL3 BH-UP",
+      "fullName": "Growatt SPH 10000TL3 BH-UP",
+      "voltageClass": "HV 100-550V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Wakeup / NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "Auto-detects Growatt ARK-2.5H-A1 (via HVC 60050-A1) or Pylontech Force H2 on CAN Pin 4/5.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Growatt SPH10000 BH-UP",
+        "SPH 10K BH-UP"
+      ]
+    },
+    {
+      "slug": "growatt-min-6000tl-xh",
+      "brand": "Growatt",
+      "model": "MIN 6000TL-XH",
+      "fullName": "Growatt MIN 6000TL-XH",
+      "voltageClass": "HV 360-550V",
+      "phases": "1P",
+      "ratedPowerKw": 6,
+      "maxChargeA": 17,
+      "maxDischargeA": 17,
+      "commProtocol": "RS485 / CAN (SYS COM)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "SYS COM Port: Pin 1 = RS485-A, Pin 2 = RS485-B, Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-A",
+        "2": "RS485-B",
+        "3": "Meter-A",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Wakeup+",
+        "8": "Wakeup-"
+      },
+      "bmsCodeNote": "Battery-ready XH architecture-requires Growatt ARK XH (BDC 95045-A1) or APX HV system via SYS COM connector.",
+      "protocolFamily": "growatt_xh",
+      "aliases": [
+        "Growatt MIN 6000TL-XH",
+        "MIN 6K XH"
+      ]
+    },
+    {
+      "slug": "growatt-mod-10ktl3-xh",
+      "brand": "Growatt",
+      "model": "MOD 10KTL3-XH",
+      "fullName": "Growatt MOD 10KTL3-XH",
+      "voltageClass": "HV 600-950V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commProtocol": "RS485 / CAN (SYS COM)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "SYS COM Port: Pin 1 = RS485-A, Pin 2 = RS485-B, Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-A",
+        "2": "RS485-B",
+        "3": "Meter-A",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Wakeup+",
+        "8": "Wakeup-"
+      },
+      "bmsCodeNote": "Designed for Growatt APX HV (98045-P1) or ARK XH high-voltage DC bus (600-950V). Incompatible with 48V batteries.",
+      "protocolFamily": "growatt_xh",
+      "aliases": [
+        "Growatt MOD 10K XH",
+        "MOD 10KTL3-XH(BP)"
+      ]
+    },
+    {
+      "slug": "goodwe-gw5048d-es",
+      "brand": "GoodWe",
+      "model": "GW5048D-ES",
+      "fullName": "GoodWe GW5048D-ES",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "Configure exact battery brand (Pylontech US2000/3000/5000, Dyness, Lynx Home U, BYD LVS) in SolarGo / PV Master app.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "GoodWe ES 5kW",
+        "GW5048D-ES"
+      ]
+    },
+    {
+      "slug": "goodwe-gw5000-eh",
+      "brand": "GoodWe",
+      "model": "GW5000-EH",
+      "fullName": "GoodWe GW5000-EH",
+      "voltageClass": "HV 85-460V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "SolarGo app -> Battery Model select (BYD HVS, Pylontech Force H2, GoodWe Lynx Home F). Verify HV BMS firmware >= ARM 14.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "GoodWe EH 5K",
+        "GW5000-EH"
+      ]
+    },
+    {
+      "slug": "goodwe-gw10k-et-plus",
+      "brand": "GoodWe",
+      "model": "GW10K-ET Plus",
+      "fullName": "GoodWe GW10K-ET Plus",
+      "voltageClass": "HV 180-600V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "SolarGo -> Select BYD HVS/HVM, GoodWe Lynx Home F, Pylontech Force H2, or Dyness Tower. Custom pin-swap cable needed for BYD BMU.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "GoodWe ET 10K",
+        "GW10KN-ET",
+        "GW10K-ET+"
+      ]
+    },
+    {
+      "slug": "goodwe-gw15k-et",
+      "brand": "GoodWe",
+      "model": "GW15K-ET",
+      "fullName": "GoodWe GW15K-ET",
+      "voltageClass": "HV 200-800V",
+      "phases": "3P",
+      "ratedPowerKw": 15,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "Supports 50A HV battery bus (Lynx Home F / BYD HVM / Pylontech Force H2) via SolarGo commissioning.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "GoodWe 15K ET",
+        "GW15K-ET"
+      ]
+    },
+    {
+      "slug": "sungrow-sh5-0rs",
+      "brand": "Sungrow",
+      "model": "SH5.0RS",
+      "fullName": "Sungrow SH5.0RS",
+      "voltageClass": "HV 80-460V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 30,
+      "maxDischargeA": 30,
+      "commProtocol": "CAN",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "rj45Pinout": "BMS RJ45 / COM Block: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Enable optional on COM terminal)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "iSolarCloud auto-recognizes Sungrow SBR096-SBR256 or BYD Battery-Box HVS (requires BYD PIN 1/2 -> Sungrow CAN-H/L wiring).",
+      "protocolFamily": "sungrow_can",
+      "aliases": [
+        "Sungrow 5kW RS",
+        "SH5.0RS"
+      ]
+    },
+    {
+      "slug": "sungrow-sh10rt",
+      "brand": "Sungrow",
+      "model": "SH10RT",
+      "fullName": "Sungrow SH10RT",
+      "voltageClass": "HV 150-600V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 30,
+      "maxDischargeA": 30,
+      "commProtocol": "CAN",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "rj45Pinout": "8-Pin COM / BMS Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Green/White-Green on COM connector)",
+      "pins": {
+        "1": "RS485-A (Meter)",
+        "2": "RS485-B (Meter)",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Enable+",
+        "8": "Enable-"
+      },
+      "bmsCodeNote": "iSolarCloud Battery Selection: Sungrow SBR, BYD HVS/HVM, or Pylontech Force H2 (v112+ firmware). Boot battery first, then inverter.",
+      "protocolFamily": "sungrow_can",
+      "aliases": [
+        "Sungrow 10kW RT",
+        "SH10RT-V112",
+        "SH10RT-20"
+      ]
+    },
+    {
+      "slug": "sungrow-sh15t",
+      "brand": "Sungrow",
+      "model": "SH15T",
+      "fullName": "Sungrow SH15T",
+      "voltageClass": "HV 150-600V",
+      "phases": "3P",
+      "ratedPowerKw": 15,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commProtocol": "CAN",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "rj45Pinout": "BMS RJ45 / COM Block: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "New-gen T-Series 50A HV inverter. Native pairing with Sungrow SBH100-SBH400 & SBR series; check iSolarCloud whitelist for third-party HV.",
+      "protocolFamily": "sungrow_can",
+      "aliases": [
+        "Sungrow 15T",
+        "SH15T"
+      ]
+    },
+    {
+      "slug": "sungrow-sh25t",
+      "brand": "Sungrow",
+      "model": "SH25T",
+      "fullName": "Sungrow SH25T",
+      "voltageClass": "HV 150-600V",
+      "phases": "3P",
+      "ratedPowerKw": 25,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commProtocol": "CAN",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "rj45Pinout": "BMS RJ45 / COM Block: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "bmsCodeNote": "Commercial 25kW T-Series 3-phase hybrid. Pairs with Sungrow SBH HV stacks (up to 50A continuous).",
+      "protocolFamily": "sungrow_can",
+      "aliases": [
+        "Sungrow 25T",
+        "SH25T"
+      ]
+    },
+    {
+      "slug": "solis-s6-eh1p6k-l-plus",
+      "brand": "Solis",
+      "model": "S6-EH1P6K-L-PLUS",
+      "fullName": "Solis S6-EH1P6K-L-PLUS",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 6,
+      "maxChargeA": 135,
+      "maxDischargeA": 135,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 2,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 2 = GND, Pin 7 = RS485-A, Pin 8 = RS485-B",
+      "pins": {
+        "1": "NC",
+        "2": "GND",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "NC",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "bmsCodeNote": "Solis Cloud / LCD -> Battery Model -> PYLON, DYNESS, PYTES, BYD_LV, or User-Def (open-loop).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Solis S6 6K LV",
+        "S6-EH1P6K-L-PRO"
+      ]
+    },
+    {
+      "slug": "solis-s6-eh3p10k-h-eu",
+      "brand": "Solis",
+      "model": "S6-EH3P10K-H-EU",
+      "fullName": "Solis S6-EH3P10K-H-EU",
+      "voltageClass": "HV 120-600V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 2,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 2 = GND, Pin 7 = RS485-A, Pin 8 = RS485-B",
+      "pins": {
+        "1": "NC",
+        "2": "GND",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "NC",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "bmsCodeNote": "LCD / SolisCloud -> Battery Select: PYLON_HV (Force H2), BYD_HV (HVS/HVM), or DYNESS_HV (Tower).",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Solis S6 10K HV",
+        "S6-EH3P10K-H"
+      ]
+    },
+    {
+      "slug": "solis-rhi-5k-48es-5g",
+      "brand": "Solis",
+      "model": "RHI-5K-48ES-5G",
+      "fullName": "Solis RHI-5K-48ES-5G",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commProtocol": "CAN / RS485",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 2,
+      "rj45Pinout": "Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 2 = GND, Pin 7 = RS485-A, Pin 8 = RS485-B",
+      "pins": {
+        "1": "NC",
+        "2": "GND",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "NC",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "bmsCodeNote": "Advanced Settings -> Storage Energy Set -> Battery Select -> PYLON / AOY / DYNESS / PYTES.",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Solis RHI 5G",
+        "RHI-5K-48ES-5G"
+      ]
+    },
+    {
+      "slug": "huawei-sun2000-5ktl-l1",
+      "brand": "Huawei FusionSolar",
+      "model": "SUN2000-5KTL-L1",
+      "fullName": "Huawei SUN2000-5KTL-L1",
+      "voltageClass": "HV 350-560V",
+      "phases": "1P",
+      "ratedPowerKw": 5,
+      "maxChargeA": 15,
+      "maxDischargeA": 15,
+      "commProtocol": "RS485 + Enable",
+      "canPins": [],
+      "rs485Pins": [
+        4,
+        5
+      ],
+      "gndPin": null,
+      "rj45Pinout": "COM Port: Pin 4 = 485A2 (Batt), Pin 5 = 485B2 (Batt), Pin 7 = EN+, Pin 8 = EN- (No CAN bus)",
+      "pins": {
+        "1": "485A1 (Grid Meter)",
+        "2": "485B1 (Grid Meter)",
+        "3": "NC",
+        "4": "485A2 (Battery)",
+        "5": "485B2 (Battery)",
+        "6": "NC",
+        "7": "EN+ (Wakeup)",
+        "8": "EN- (Wakeup)"
+      },
+      "bmsCodeNote": "Proprietary FusionSolar RS485 + Enable wakeup loop. Auto-discovers Huawei LUNA2000-S0/S1 only (no open-loop or 3rd-party CAN).",
+      "protocolFamily": "huawei_proprietary",
+      "aliases": [
+        "Huawei 5KTL-L1",
+        "SUN2000-5KTL-L1"
+      ]
+    },
+    {
+      "slug": "huawei-sun2000-10ktl-m1",
+      "brand": "Huawei FusionSolar",
+      "model": "SUN2000-10KTL-M1",
+      "fullName": "Huawei SUN2000-10KTL-M1",
+      "voltageClass": "HV 600-980V",
+      "phases": "3P",
+      "ratedPowerKw": 10,
+      "maxChargeA": 17,
+      "maxDischargeA": 17,
+      "commProtocol": "RS485 + Enable",
+      "canPins": [],
+      "rs485Pins": [
+        4,
+        5
+      ],
+      "gndPin": null,
+      "rj45Pinout": "COM Port: Pin 4 = 485A2 (Batt), Pin 5 = 485B2 (Batt), Pin 7 = EN+, Pin 8 = EN- (High-current 13.5A M1-HC)",
+      "pins": {
+        "1": "485A1 (Grid Meter)",
+        "2": "485B1 (Grid Meter)",
+        "3": "NC",
+        "4": "485A2 (Battery)",
+        "5": "485B2 (Battery)",
+        "6": "NC",
+        "7": "EN+ (Wakeup)",
+        "8": "EN- (Wakeup)"
+      },
+      "bmsCodeNote": "Proprietary Huawei LUNA2000-S0/S1 RS485+EN protocol via FusionSolar App. Requires 600-980V DC bus handshake.",
+      "protocolFamily": "huawei_proprietary",
+      "aliases": [
+        "Huawei 10KTL-M1",
+        "SUN2000-10KTL-M1-HC"
+      ]
+    },
+    {
+      "slug": "victron-easysolar-ii-48-5000-gx",
+      "brand": "Victron Energy",
+      "model": "EasySolar-II 48/5000 GX",
+      "fullName": "Victron EasySolar-II 48/5000 GX",
+      "voltageClass": "LV 48V",
+      "phases": "1P",
+      "ratedPowerKw": 4,
+      "maxChargeA": 70,
+      "maxDischargeA": 100,
+      "commProtocol": "VE.Can (BMS-Can 500kbps)",
+      "canPins": [
+        7,
+        8
+      ],
+      "rs485Pins": [],
+      "gndPin": 3,
+      "rj45Pinout": "BMS-Can Port: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND (Requires Type-A or Type-B cable for Pin 4/5 batteries!)",
+      "pins": {
+        "1": "NC (Do Not Connect)",
+        "2": "NC (Do Not Connect)",
+        "3": "GND",
+        "4": "NC (Do Not Connect)",
+        "5": "NC (Do Not Connect)",
+        "6": "NC",
+        "7": "CAN-H",
+        "8": "CAN-L"
+      },
+      "bmsCodeNote": "GX Settings -> Services -> VE.Can / BMS-Can port -> CAN-bus BMS (500 kbit/s) + enable DVCC. Insert RJ45 terminator in unused port.",
+      "protocolFamily": "victron_vecan",
+      "aliases": [
+        "Victron Cerbo GX + MultiPlus-II 48/5000",
+        "Victron EasySolar-II GX"
+      ]
+    }
+  ],
+  "batteries": [
+    {
+      "slug": "pylontech-us2000c",
+      "brand": "Pylontech",
+      "model": "US2000C",
+      "fullName": "Pylontech US2000C",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 2.4,
+      "nominalV": 48,
+      "maxChargeA": 25,
+      "maxDischargeA": 50,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "A/CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Pin 1/2/3 must remain disconnected on Type-A cables)",
+      "pins": {
+        "1": "RS485-B (Do Not Connect on CAN)",
+        "2": "RS485-A (Do Not Connect on CAN)",
+        "3": "GND (Alt)",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "ADD DIP 1-4 = 0000 (all DOWN) for 500kbps CAN on Master pack. Set DIP 1 UP only for 9600bps RS485 legacy mode.",
+      "protocolCode": "PYLON / Code 00 (500kbps CAN)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "US2000C",
+        "Pylontech 2.4kWh"
+      ]
+    },
+    {
+      "slug": "pylontech-us3000c",
+      "brand": "Pylontech",
+      "model": "US3000C",
+      "fullName": "Pylontech US3000C",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 3.55,
+      "nominalV": 48,
+      "maxChargeA": 37,
+      "maxDischargeA": 74,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "A/CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (15S 48V LFP)",
+      "pins": {
+        "1": "NC / RS485",
+        "2": "NC / RS485",
+        "3": "GND (Alt)",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "ADD DIP 1-4 = 0000 (all DOWN) on Master unit. Only Master battery connects to inverter A/CAN port.",
+      "protocolCode": "PYLON / Code 00 (500kbps CAN)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "US3000C",
+        "Pylontech 3.5kWh"
+      ]
+    },
+    {
+      "slug": "pylontech-us5000",
+      "brand": "Pylontech",
+      "model": "US5000",
+      "fullName": "Pylontech US5000",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 4.8,
+      "nominalV": 48,
+      "maxChargeA": 80,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "A/CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (120Ω internal termination active)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "GND (Alt)",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "ADD DIP 1-4 = 0000 on Master. Connect Link Port 1 -> Link Port 0 down the stack; leave Master Link Port 0 empty.",
+      "protocolCode": "PYLON / Code 00 (500kbps CAN)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "US5000",
+        "Pylontech 4.8kWh"
+      ]
+    },
+    {
+      "slug": "pylontech-force-l2",
+      "brand": "Pylontech",
+      "model": "Force L2",
+      "fullName": "Pylontech Force L2",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 7.1,
+      "nominalV": 48,
+      "maxChargeA": 70,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "BMS Top Controller CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "ADD DIP = 0000 for 500kbps CAN. Stackable 2-4 modules (7.1-14.2 kWh) with auto-addressing top BMS.",
+      "protocolCode": "PYLON / Code 00 (500kbps CAN)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Force L2",
+        "Pylontech Force-L2"
+      ]
+    },
+    {
+      "slug": "pylontech-force-h2",
+      "brand": "Pylontech",
+      "model": "Force H2",
+      "fullName": "Pylontech Force H2",
+      "voltageClass": "HV",
+      "capacityKwh": 10.65,
+      "nominalV": 288,
+      "maxChargeA": 37,
+      "maxDischargeA": 37,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "BMU CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (192V-384V stack)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "Auto-addressed 2-4 module stack (96V/module -> 192V/288V/384V). Configure inverter for PYLON-HV / Force H2.",
+      "protocolCode": "PYLON-HV / Force H2 CAN",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Force H2",
+        "Pylontech HV"
+      ]
+    },
+    {
+      "slug": "byd-lvs",
+      "brand": "BYD",
+      "model": "Battery-Box Premium LVS",
+      "fullName": "BYD Battery-Box Premium LVS",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 8,
+      "nominalV": 51.2,
+      "maxChargeA": 130,
+      "maxDischargeA": 130,
+      "commPort": "BMU RJ45 INV / Terminal Block",
+      "canPins": [
+        1,
+        2
+      ],
+      "rs485Pins": [],
+      "gndPin": 3,
+      "canPinout": "BMU RJ45 INV Port: Pin 1 = CAN-H, Pin 2 = CAN-L, Pin 3 = GND (Swap to Pin 4/5 for Deye/GoodWe/Solis!)",
+      "pins": {
+        "1": "CAN-H",
+        "2": "CAN-L",
+        "3": "GND",
+        "4": "NC",
+        "5": "NC",
+        "6": "NC",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "No physical DIP switches-commission via Be Connect 2.0 / Be Connect Plus app and select inverter brand (Deye, Victron, GoodWe, SMA).",
+      "protocolCode": "BYD-LVS (Be Connect App Profile)",
+      "protocolFamily": "byd_bmu",
+      "aliases": [
+        "BYD LVS 8.0",
+        "BYD LVS 4.0",
+        "Battery-Box LVS"
+      ]
+    },
+    {
+      "slug": "byd-hvs",
+      "brand": "BYD",
+      "model": "Battery-Box Premium HVS",
+      "fullName": "BYD Battery-Box Premium HVS",
+      "voltageClass": "HV",
+      "capacityKwh": 7.7,
+      "nominalV": 307.2,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commPort": "BCU RJ45 INV / Terminal Block",
+      "canPins": [
+        1,
+        2
+      ],
+      "rs485Pins": [],
+      "gndPin": 3,
+      "canPinout": "BCU RJ45 INV Port: Pin 1 = CAN-H, Pin 2 = CAN-L, Pin 3 = GND (Requires Pin 1->4, Pin 2->5 crossover for Pin 4/5 inverters!)",
+      "pins": {
+        "1": "CAN-H",
+        "2": "CAN-L",
+        "3": "GND",
+        "4": "NC",
+        "5": "NC",
+        "6": "NC",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "Commission with Be Connect Plus app (select On-Grid / Back-Up + Inverter Brand: Fronius, SMA, GoodWe, Sungrow, Solis, Deye).",
+      "protocolCode": "BYD-HVS (Be Connect App Profile)",
+      "protocolFamily": "byd_bmu",
+      "aliases": [
+        "BYD HVS 7.7",
+        "BYD HVS 10.2",
+        "Battery-Box HVS"
+      ]
+    },
+    {
+      "slug": "byd-hvm",
+      "brand": "BYD",
+      "model": "Battery-Box Premium HVM",
+      "fullName": "BYD Battery-Box Premium HVM",
+      "voltageClass": "HV",
+      "capacityKwh": 11,
+      "nominalV": 204.8,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commPort": "BCU RJ45 INV / Terminal Block",
+      "canPins": [
+        1,
+        2
+      ],
+      "rs485Pins": [],
+      "gndPin": 3,
+      "canPinout": "BCU RJ45 INV Port: Pin 1 = CAN-H, Pin 2 = CAN-L, Pin 3 = GND (Swap Pin 1/2 -> Pin 4/5 for standard inverters)",
+      "pins": {
+        "1": "CAN-H",
+        "2": "CAN-L",
+        "3": "GND",
+        "4": "NC",
+        "5": "NC",
+        "6": "NC",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "3-8 modules (153.6V-409.6V, 50A continuous). Always set inverter brand and module count inside Be Connect Plus before inverter startup.",
+      "protocolCode": "BYD-HVM (Be Connect App Profile)",
+      "protocolFamily": "byd_bmu",
+      "aliases": [
+        "BYD HVM 11.0",
+        "BYD HVM 16.6",
+        "Battery-Box HVM"
+      ]
+    },
+    {
+      "slug": "dyness-b4850",
+      "brand": "Dyness",
+      "model": "B4850",
+      "fullName": "Dyness B4850",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 2.4,
+      "nominalV": 48,
+      "maxChargeA": 50,
+      "maxDischargeA": 50,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B (Alt)",
+        "2": "RS485-A (Alt)",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "4-bit DIP on Master: 0100 (DIP 2 ON) for Deye/Solis/GoodWe CAN; 0010 (DIP 3 ON) for Growatt; 0000 for Pylontech emulation.",
+      "protocolCode": "DYNESS CAN (DIP-Selectable)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Dyness 2.4kWh",
+        "B4850"
+      ]
+    },
+    {
+      "slug": "dyness-a48100",
+      "brand": "Dyness",
+      "model": "A48100",
+      "fullName": "Dyness A48100",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 4.8,
+      "nominalV": 48,
+      "maxChargeA": 75,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "DIP 1-4 on Master: 0100 (DIP 2 ON) for Deye/GoodWe/Solis CAN; 0110 for Victron; restart battery after changing DIP switches.",
+      "protocolCode": "DYNESS CAN (DIP-Selectable)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Dyness 4.8kWh",
+        "A48100",
+        "DL5.0C"
+      ]
+    },
+    {
+      "slug": "dyness-powerbox-f10",
+      "brand": "Dyness",
+      "model": "Powerbox F-10.0",
+      "fullName": "Dyness Powerbox F-10.0",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 9.6,
+      "nominalV": 51.2,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Wall-mounted IP65)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "Set DIP 2 ON (0100) for Deye/Solis/GoodWe CAN, or DIP 1+2 ON for Victron. Single unit supports up to 100A continuous.",
+      "protocolCode": "DYNESS CAN / PYLON",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Powerbox F10",
+        "Dyness 10kWh"
+      ]
+    },
+    {
+      "slug": "dyness-tower-t10",
+      "brand": "Dyness",
+      "model": "Tower T10",
+      "fullName": "Dyness Tower T10",
+      "voltageClass": "HV",
+      "capacityKwh": 10.66,
+      "nominalV": 288,
+      "maxChargeA": 37,
+      "maxDischargeA": 37,
+      "commPort": "BDU CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        7,
+        8
+      ],
+      "gndPin": 6,
+      "canPinout": "BDU COM Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A",
+        "8": "RS485-B"
+      },
+      "dipSwitchNote": "Select inverter protocol in Dyness Smart ESS app / BDU WiFi setup (GoodWe ET, Deye HP3, Solis S6-H, Growatt BH-UP).",
+      "protocolCode": "DYNESS-HV CAN",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Dyness Tower T10",
+        "Tower T10"
+      ]
+    },
+    {
+      "slug": "eg4-lifepower4",
+      "brand": "EG4 Electronics",
+      "model": "LifePower4 48V",
+      "fullName": "EG4 LifePower4 48V",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 5.12,
+      "nominalV": 51.2,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commPort": "RS485 / CAN (v2)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "Pin 1 = RS485-B, Pin 2 = RS485-A; Pin 4 = CAN-H, Pin 5 = CAN-L (v2 hardware / CAN firmware), Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H (v2)",
+        "5": "CAN-L (v2)",
+        "6": "GND",
+        "7": "RS485-A (Link)",
+        "8": "RS485-B (Link)"
+      },
+      "dipSwitchNote": "v1 uses RS485 only (ID=1: 1000 or 0000 depending on rev, requires EG4-to-Deye/Growatt RS485 or User-Def voltage). v2 supports CAN Pylon/EG4.",
+      "protocolCode": "EG4 RS485 (L01) / CAN (v2)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "EG4 LifePower4",
+        "LifePower4 5.12kWh"
+      ]
+    },
+    {
+      "slug": "eg4-powerpro-wallmount",
+      "brand": "EG4 Electronics",
+      "model": "PowerPro WallMount",
+      "fullName": "EG4 PowerPro WallMount",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 14.3,
+      "nominalV": 51.2,
+      "maxChargeA": 200,
+      "maxDischargeA": 200,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "Select CAN protocol directly on LCD touchscreen (EG4/Luxpower, Pylontech, Deye, Growatt, Victron) and set Master ID=1.",
+      "protocolCode": "EG4 / PYLON / LUX CAN",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "EG4 PowerPro 14.3kWh",
+        "PowerPro All-Weather"
+      ]
+    },
+    {
+      "slug": "pytes-e-box-48100r",
+      "brand": "Pytes",
+      "model": "E-Box 48100R",
+      "fullName": "Pytes E-Box 48100R",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 5.12,
+      "nominalV": 51.2,
+      "maxChargeA": 50,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Pin 1/2/3/7/8 NC on CAN cable)",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "DIP 1-4: 0000 for Deye/Solis/GoodWe/Victron auto-CAN; 1000 for Growatt SPF. Power cycle SW button after DIP change.",
+      "protocolCode": "PYTES / PYLON CAN (500kbps)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Pytes 48100R",
+        "E-Box 48100R-C"
+      ]
+    },
+    {
+      "slug": "seplos-mason-280l",
+      "brand": "Seplos",
+      "model": "Mason 280L",
+      "fullName": "Seplos Mason 280L",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 14.3,
+      "nominalV": 51.2,
+      "maxChargeA": 200,
+      "maxDischargeA": 200,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND; RS485 Port: Pin 1 = B, Pin 2 = A",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "RS485-A (Link)",
+        "8": "RS485-B (Link)"
+      },
+      "dipSwitchNote": "DIP 1-8 = 00000000 (Master Address 0). Set CAN protocol via BMS Studio PC tool or LCD menu (Pylontech, Deye, Growatt, GoodWe, Victron).",
+      "protocolCode": "SEPLOS CAN (Pylon / Deye / Growatt)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Seplos 280L",
+        "Seplos 14.3kWh",
+        "Seplos BMS V3"
+      ]
+    },
+    {
+      "slug": "sok-48v-100ah",
+      "brand": "SOK Battery",
+      "model": "48V 100Ah Pro",
+      "fullName": "SOK 48V 100Ah Pro",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 5.12,
+      "nominalV": 51.2,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "CAN Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "DIP 1-4 = 1000 (Master Address 1) for closed-loop CAN; use SOK BMS Tools to switch protocol between Pylontech/Deye/Victron and Growatt.",
+      "protocolCode": "SOK CAN (Pylon / Victron)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "SOK 48V 100Ah",
+        "SOK Server Rack"
+      ]
+    },
+    {
+      "slug": "deye-rw-m6-1",
+      "brand": "Deye",
+      "model": "RW-M6.1",
+      "fullName": "Deye RW-M6.1",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 6.14,
+      "nominalV": 51.2,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commPort": "CAN / RS485 (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "PCS Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "DIP 1-4 auto-address or Master ID=1. Direct straight-through CAT5e/6 patch cable from Battery PCS port to Deye BMS port.",
+      "protocolCode": "DEYE Code 00 (Native CAN)",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Deye RW-M6.1-B",
+        "Deye 6.1kWh"
+      ]
+    },
+    {
+      "slug": "growatt-ark-2-5h-a1",
+      "brand": "Growatt",
+      "model": "ARK 2.5H-A1",
+      "fullName": "Growatt ARK 2.5H-A1",
+      "voltageClass": "HV",
+      "capacityKwh": 10.24,
+      "nominalV": 204.8,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commPort": "CAN (via HVC 60050-A1)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [
+        1,
+        2
+      ],
+      "gndPin": 6,
+      "canPinout": "HVC 60050-A1 INV Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 1 = RS485-B, Pin 2 = RS485-A, Pin 6 = GND",
+      "pins": {
+        "1": "RS485-B",
+        "2": "RS485-A",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Wakeup+",
+        "8": "Wakeup-"
+      },
+      "dipSwitchNote": "Requires minimum 3-4 modules (153.6V-204.8V) + Growatt HVC 60050-A1 BMS controller (for SPH BH-UP) or BDC 95045-A1 (for MIN XH).",
+      "protocolCode": "GROWATT ARK-HV CAN",
+      "protocolFamily": "growatt_ark",
+      "aliases": [
+        "ARK 2.5H-A1",
+        "Growatt ARK 10.2kWh"
+      ]
+    },
+    {
+      "slug": "goodwe-lynx-home-u",
+      "brand": "GoodWe",
+      "model": "Lynx Home U",
+      "fullName": "GoodWe Lynx Home U",
+      "voltageClass": "LV 48V",
+      "capacityKwh": 5.4,
+      "nominalV": 51.2,
+      "maxChargeA": 100,
+      "maxDischargeA": 100,
+      "commPort": "CAN (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "canPinout": "COM Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND (Auto-recognition with GoodWe ES/EM/SBP)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "NC",
+        "8": "NC"
+      },
+      "dipSwitchNote": "Zero DIP switches-plug-and-play auto-addressing up to 6 units (32.4 kWh) via GoodWe SolarGo app.",
+      "protocolCode": "GOODWE LYNX-U CAN",
+      "protocolFamily": "standard_can",
+      "aliases": [
+        "Lynx Home U 5.4kWh",
+        "LX U5.4-L"
+      ]
+    },
+    {
+      "slug": "huawei-luna2000-10-s0",
+      "brand": "Huawei FusionSolar",
+      "model": "LUNA2000-10-S0",
+      "fullName": "Huawei LUNA2000-10-S0",
+      "voltageClass": "HV",
+      "capacityKwh": 10,
+      "nominalV": 400,
+      "maxChargeA": 25,
+      "maxDischargeA": 25,
+      "commPort": "Proprietary RS485 + Enable",
+      "canPins": [],
+      "rs485Pins": [
+        4,
+        5
+      ],
+      "gndPin": null,
+      "canPinout": "Power Module COM: Pin 4 = 485A, Pin 5 = 485B, Pin 7 = EN+, Pin 8 = EN- (No standard CAN!)",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "485A (Inv COM Pin 4)",
+        "5": "485B (Inv COM Pin 5)",
+        "6": "NC",
+        "7": "EN+ (Inv COM Pin 7)",
+        "8": "EN- (Inv COM Pin 8)"
+      },
+      "dipSwitchNote": "No DIP switches. Built-in DC-DC optimizer regulates DC bus to 380-450V (1P L1) or 600-900V (3P M1); strictly locked to Huawei SUN2000.",
+      "protocolCode": "HUAWEI LUNA2000 RS485+EN",
+      "protocolFamily": "huawei_luna",
+      "aliases": [
+        "LUNA2000 10kWh",
+        "LUNA2000-10-S0"
+      ]
+    },
+    {
+      "slug": "sungrow-sbr096",
+      "brand": "Sungrow",
+      "model": "SBR096",
+      "fullName": "Sungrow SBR096",
+      "voltageClass": "HV",
+      "capacityKwh": 9.6,
+      "nominalV": 192,
+      "maxChargeA": 30,
+      "maxDischargeA": 30,
+      "commPort": "CAN (RJ45)",
+      "canPins": [
+        4,
+        5
+      ],
+      "rs485Pins": [],
+      "gndPin": 6,
+      "canPinout": "BMS RJ45 Port: Pin 4 = CAN-H, Pin 5 = CAN-L, Pin 6 = GND",
+      "pins": {
+        "1": "NC",
+        "2": "NC",
+        "3": "NC",
+        "4": "CAN-H",
+        "5": "CAN-L",
+        "6": "GND",
+        "7": "Wakeup+",
+        "8": "Wakeup-"
+      },
+      "dipSwitchNote": "3x 3.2kWh LFP modules (192V nominal). Auto-detected by Sungrow SH-RS and SH-RT inverters via iSolarCloud.",
+      "protocolCode": "SUNGROW SBR CAN",
+      "protocolFamily": "sungrow_sbr",
+      "aliases": [
+        "Sungrow SBR096",
+        "SBR 9.6kWh"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "slug": "deye-sun-5k-sg03lp1-pylontech-us5000",
+      "inverter": "deye-sun-5k-sg03lp1",
+      "battery": "pylontech-us5000",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (Pylontech CAN 500kbps)",
+      "batteryDip": "ADD DIP 1-4 = 0000 (all DOWN) on Master pack; connect to A/CAN port.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L), Pin 6 (GND) -> Pin 6 (GND). Straight-through CAT5e/6 works; snip Pins 1-3 if experiencing phantom noise.",
+      "notes": "Gold-standard 48V closed-loop pairing. 1x US5000 supplies 80A rec / 100A max discharge (use 2x US5000 for full 120A continuous Deye 5K rating)."
+    },
+    {
+      "slug": "deye-sun-5k-sg03lp1-pylontech-us3000c",
+      "inverter": "deye-sun-5k-sg03lp1",
+      "battery": "pylontech-us3000c",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (Pylontech CAN)",
+      "batteryDip": "ADD DIP 1-4 = 0000 on Master unit.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Single US3000C recommends 37A continuous (74A max). Pair at least 2-3 US3000C modules in parallel for a 5kW inverter."
+    },
+    {
+      "slug": "deye-sun-5k-sg03lp1-deye-rw-m6-1",
+      "inverter": "deye-sun-5k-sg03lp1",
+      "battery": "deye-rw-m6-1",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (Auto Deye BMS)",
+      "batteryDip": "Master ID=1 (Auto-addressing enabled).",
+      "pinMapping": "Pin 4 -> Pin 4 (CAN-H), Pin 5 -> Pin 5 (CAN-L), Pin 1/2 -> Pin 1/2 (RS485), Pin 6 -> Pin 6 (GND). Standard straight T568B patch cord.",
+      "notes": "Native OEM ecosystem match. Supports full closed-loop SOC, dynamic charge limits, and inverter-side battery firmware updates."
+    },
+    {
+      "slug": "deye-sun-5k-sg03lp1-dyness-a48100",
+      "inverter": "deye-sun-5k-sg03lp1",
+      "battery": "dyness-a48100",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (CAN 500kbps)",
+      "batteryDip": "Master DIP 1-4 = 0100 (DIP 2 ON, others OFF).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L), Pin 6 (GND) -> Pin 6 (GND).",
+      "notes": "Always power-cycle the Dyness A48100 after toggling DIP 2 ON. Plug into Deye BMS port (not RS485 meter port)."
+    },
+    {
+      "slug": "deye-sun-5k-sg03lp1-pytes-e-box-48100r",
+      "inverter": "deye-sun-5k-sg03lp1",
+      "battery": "pytes-e-box-48100r",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (CAN)",
+      "batteryDip": "DIP 1-4 = 0000 on Master pack.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6. Avoid connecting Pins 1-3/7-8.",
+      "notes": "Plug into Pytes CAN port (not RS485) and Deye BMS port. Pytes recommends 50A continuous charge per pack (100A peak)."
+    },
+    {
+      "slug": "deye-sun-6k-sg05lp1-deye-rw-m6-1",
+      "inverter": "deye-sun-6k-sg05lp1",
+      "battery": "deye-rw-m6-1",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (Deye CAN)",
+      "batteryDip": "Master ID=1.",
+      "pinMapping": "Straight-through CAT5e/6: Pin 4 CAN-H, Pin 5 CAN-L, Pin 6 GND.",
+      "notes": "SG05LP1 shares the exact SG03LP1 BMS Pin 4/5 layout; 2x RW-M6.1 recommended to utilize full 135A charge/discharge."
+    },
+    {
+      "slug": "deye-sun-6k-sg05lp1-pylontech-us5000",
+      "inverter": "deye-sun-6k-sg05lp1",
+      "battery": "pylontech-us5000",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "ADD DIP 1-4 = 0000 on Master.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Instant closed-loop handshake. Use 2x US5000 in parallel for 160A continuous headroom under 135A inverter peak."
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1-seplos-mason-280l",
+      "inverter": "deye-sun-8k-sg01lp1",
+      "battery": "seplos-mason-280l",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (Pylontech / Deye CAN)",
+      "batteryDip": "DIP 1-8 = 00000000 (Addr 0). BMS Studio CAN Protocol = Pylontech or Deye.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L), Pin 6 (GND) -> Pin 6 (GND).",
+      "notes": "One 14.3 kWh Mason 280L handles 200A continuous, matching the 190A rating of the Deye 8K cleanly."
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1-eg4-powerpro-wallmount",
+      "inverter": "deye-sun-8k-sg01lp1",
+      "battery": "eg4-powerpro-wallmount",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (CAN)",
+      "batteryDip": "On PowerPro touchscreen: Protocol -> Pylontech or Deye CAN, ID = 1.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "200A internal BMS matches Deye 8K's 190A bus; straight-through CAT6 from PowerPro CAN port to Deye BMS port."
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1-dyness-powerbox-f10",
+      "inverter": "deye-sun-8k-sg01lp1",
+      "battery": "dyness-powerbox-f10",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "DIP 2 ON (0100) for Deye CAN.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Single Powerbox F-10.0 caps at 100A continuous; Deye automatically obeys the 100A BMS charge/discharge ceiling."
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1-byd-lvs",
+      "inverter": "deye-sun-8k-sg01lp1",
+      "battery": "byd-lvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "Lithium Mode 00 (BYD / Standard CAN)",
+      "batteryDip": "Be Connect 2.0 App -> Select Inverter: Deye LV.",
+      "pinMapping": "CUSTOM PIN-SWAP REQUIRED: BYD BMU Pin 1 (CAN-H) -> Deye Pin 4 (CAN-H), BYD Pin 2 (CAN-L) -> Deye Pin 5 (CAN-L), BYD Pin 3 (GND) -> Deye Pin 6 (GND). Do NOT use straight-through cable!",
+      "notes": "Classic installer gotcha: BYD BMU puts CAN on Pins 1 & 2, whereas Deye expects CAN on Pins 4 & 5. Crimp a custom crossover or wire via BMU terminal block."
+    },
+    {
+      "slug": "deye-sun-12k-sg04lp3-seplos-mason-280l",
+      "inverter": "deye-sun-12k-sg04lp3",
+      "battery": "seplos-mason-280l",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "Addr 0 (00000000), CAN Protocol = Pylontech / Deye.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "For full 240A output on the 12K 3-phase Deye, run 2x Mason 280L packs in parallel (400A combined BMS capability)."
+    },
+    {
+      "slug": "deye-sun-12k-sg04lp3-pylontech-force-l2",
+      "inverter": "deye-sun-12k-sg04lp3",
+      "battery": "pylontech-force-l2",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "ADD DIP = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Force L2 top BMS unit handles 100A continuous per tower; parallel two towers or cap Deye max amps to 100A."
+    },
+    {
+      "slug": "deye-sun-16k-sg01lp1-seplos-mason-280l",
+      "inverter": "deye-sun-16k-sg01lp1",
+      "battery": "seplos-mason-280l",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "Master DIP = 00000000, Slave #2 DIP = 10000000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Pair 2x Mason 280L (28.6 kWh / 400A total) to safely feed the 16K Deye's 290A peak DC draw."
+    },
+    {
+      "slug": "deye-sun-10k-sg01hp3-pylontech-force-h2",
+      "inverter": "deye-sun-10k-sg01hp3",
+      "battery": "pylontech-force-h2",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00 (HV CAN)",
+      "batteryDip": "Auto-addressed 3-4 module HV stack (288V-384V).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L), Pin 6 (GND) -> Pin 6 (GND).",
+      "notes": "Both support HV 160-700V DC bus and standard Pin 4/5 CAN. Ensure Force H2 has >=2 modules (192V+) to exceed 160V Deye minimum."
+    },
+    {
+      "slug": "deye-sun-10k-sg01hp3-dyness-tower-t10",
+      "inverter": "deye-sun-10k-sg01hp3",
+      "battery": "dyness-tower-t10",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium Mode 00",
+      "batteryDip": "Dyness BDU app -> Select Deye HV.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Tower T10 (288V, 37A) matches the 37A port rating of the Deye SUN-10K-SG01HP3 almost 1:1."
+    },
+    {
+      "slug": "deye-sun-20k-sg01hp3-byd-hvs",
+      "inverter": "deye-sun-20k-sg01hp3",
+      "battery": "byd-hvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "Lithium Mode 00 (HV CAN)",
+      "batteryDip": "Be Connect Plus -> Select Deye HV.",
+      "pinMapping": "CUSTOM PIN-SWAP REQUIRED: BYD BCU Pin 1 (CAN-H) -> Deye Pin 4, BYD Pin 2 (CAN-L) -> Deye Pin 5, BYD Pin 3 (GND) -> Deye Pin 6.",
+      "notes": "BYD HVS max current is 25A per tower; connect two parallel towers or set Battery 1 charge/discharge limit to 25A."
+    },
+    {
+      "slug": "growatt-spf-5000-es-pylontech-us5000",
+      "inverter": "growatt-spf-5000-es",
+      "battery": "pylontech-us5000",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Program 05 = Li | Program 36 = L52 (CAN 500kbps)",
+      "batteryDip": "ADD DIP 1-4 = 0000 (CAN 500kbps).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L), Pin 6 (GND) -> Pin 6 (GND).",
+      "notes": "If Error 201 or Error 401 appears, verify cable is in Pylontech A/CAN port and Growatt BMS port (NOT RS485 port), and confirm Program 36 = L52."
+    },
+    {
+      "slug": "growatt-spf-5000-es-eg4-lifepower4",
+      "inverter": "growatt-spf-5000-es",
+      "battery": "eg4-lifepower4",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Program 05 = Li | Program 36 = L01 (RS485) or L52 (CAN on v2)",
+      "batteryDip": "EG4 Master ID = 1 (DIP 1 ON on v1 RS485, or 0000 on v2 CAN).",
+      "pinMapping": "RS485 (v1): Pin 1 (485-B) -> Pin 1, Pin 2 (485-A) -> Pin 2. CAN (v2): Pin 4 -> Pin 4, Pin 5 -> Pin 5.",
+      "notes": "EG4 LifePower4 v1 lacks CAN and requires RS485 Pins 1/2 with Program 36 = L01/L02. v2 hardware supports CAN L52."
+    },
+    {
+      "slug": "growatt-spf-5000-es-seplos-mason-280l",
+      "inverter": "growatt-spf-5000-es",
+      "battery": "seplos-mason-280l",
+      "verdict": "open_loop_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "Program 05 = USE | Bulk 56.4V | Float 54.4V | Cut-off 46.0V (or L52 if flashed)",
+      "batteryDip": "No BMS comm cable needed in USE mode (or set Seplos CAN protocol to Growatt L52 for closed-loop).",
+      "pinMapping": "Open-loop voltage mode uses DC power cables only; if attempting closed-loop CAN, map Pin 4/5 with Seplos Growatt CAN firmware.",
+      "notes": "Many legacy SPF 5000 ES firmware builds reject third-party BMS checksums on L52. Running Program 05 = USE with 56.4V bulk and 46.0V cutoff is 100% reliable."
+    },
+    {
+      "slug": "growatt-sph-5000tl-bl-up-pylontech-us3000c",
+      "inverter": "growatt-sph-5000tl-bl-up",
+      "battery": "pylontech-us3000c",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Battery Type = Lithium (Protocol L52 CAN)",
+      "batteryDip": "ADD DIP 1-4 = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "SPH 5000TL BL-UP supports 95A; connect 2x US3000C minimum to avoid BMS current limiting."
+    },
+    {
+      "slug": "growatt-sph-5000tl-bl-up-dyness-b4850",
+      "inverter": "growatt-sph-5000tl-bl-up",
+      "battery": "dyness-b4850",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Battery Type = Lithium (Protocol L52)",
+      "batteryDip": "DIP 1-4 = 0010 (DIP 3 ON for Growatt CAN).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Dyness DIP 3 ON enables Growatt CAN framing; restart Dyness after setting DIP switches."
+    },
+    {
+      "slug": "growatt-sph-10000tl3-bh-up-growatt-ark-2-5h-a1",
+      "inverter": "growatt-sph-10000tl3-bh-up",
+      "battery": "growatt-ark-2-5h-a1",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Auto-Detected (ARK-HV CAN)",
+      "batteryDip": "Use Growatt HVC 60050-A1 high-voltage BMS box; 4+ modules (204.8V+).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6, Pin 7/8 Wakeup.",
+      "notes": "Native Growatt HV ecosystem. Always power on HVC BMS controller before closing inverter DC breaker."
+    },
+    {
+      "slug": "growatt-sph-10000tl3-bh-up-pylontech-force-h2",
+      "inverter": "growatt-sph-10000tl3-bh-up",
+      "battery": "pylontech-force-h2",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Lithium HV (Pylontech Force H2 CAN)",
+      "batteryDip": "Auto-addressed 3-4 modules (288V-384V).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Verified closed-loop HV pairing. BH-UP 25A max charge/discharge fits Force H2's 37A limit cleanly."
+    },
+    {
+      "slug": "goodwe-gw5048d-es-goodwe-lynx-home-u",
+      "inverter": "goodwe-gw5048d-es",
+      "battery": "goodwe-lynx-home-u",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "SolarGo -> Battery: GoodWe Lynx Home U",
+      "batteryDip": "Zero DIP switches (auto-addressing).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Plug-and-play native GoodWe LV combination with automatic SOC calibration."
+    },
+    {
+      "slug": "goodwe-gw5048d-es-pylontech-us3000c",
+      "inverter": "goodwe-gw5048d-es",
+      "battery": "pylontech-us3000c",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "SolarGo / PV Master -> Select Pylontech US3000B/C",
+      "batteryDip": "ADD DIP 1-4 = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Select exact US3000 model and module count in SolarGo so GoodWe enforces proper charge current limits."
+    },
+    {
+      "slug": "goodwe-gw5048d-es-dyness-b4850",
+      "inverter": "goodwe-gw5048d-es",
+      "battery": "dyness-b4850",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "SolarGo -> Battery: Dyness Powerbox / B4850",
+      "batteryDip": "Master DIP 1-4 = 0100 (DIP 2 ON).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Verify GoodWe ARM firmware is >= rev 11 if Error 37 persists with Dyness B4850."
+    },
+    {
+      "slug": "goodwe-gw5048d-es-sok-48v-100ah",
+      "inverter": "goodwe-gw5048d-es",
+      "battery": "sok-48v-100ah",
+      "verdict": "open_loop_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "SolarGo -> Self-Define Lithium / Lead-Acid Voltage Mode (56.0V Float/Bulk, 46.5V Cutoff)",
+      "batteryDip": "Set SOK DIP 1-4 = 1000; open-loop operates without BMS cable (or use Pylontech CAN emulation at installer risk).",
+      "pinMapping": "Open-loop voltage control via DC cables only. Optional experimental CAN uses Pin 4/5 with SOK set to Pylontech protocol.",
+      "notes": "GoodWe ES enforces strict BMS handshake validation; SOK is not on GoodWe's official OEM whitelist, so Self-Define voltage mode is the safe fallback."
+    },
+    {
+      "slug": "goodwe-gw10k-et-plus-byd-hvs",
+      "inverter": "goodwe-gw10k-et-plus",
+      "battery": "byd-hvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "SolarGo -> Battery: BYD Battery-Box Premium HVS (ARM >= 19)",
+      "batteryDip": "Be Connect Plus -> Select GoodWe ET + exact HVS module count.",
+      "pinMapping": "CUSTOM PIN-SWAP REQUIRED: BYD BCU Pin 1 (CAN-H) -> GoodWe Pin 4 (CAN-H), BYD Pin 2 (CAN-L) -> GoodWe Pin 5 (CAN-L), BYD Pin 3 (GND) -> GoodWe Pin 6 (GND).",
+      "notes": "One of Europe's top residential HV combos. Must use the pin-swapped BYD-to-GoodWe cable or wire directly into the BYD BCU terminal block."
+    },
+    {
+      "slug": "goodwe-gw10k-et-plus-pylontech-force-h2",
+      "inverter": "goodwe-gw10k-et-plus",
+      "battery": "pylontech-force-h2",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "SolarGo -> Battery: Pylontech Force H2",
+      "batteryDip": "3-4 modules (288V-384V), auto-addressed.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5, Pin 6 (GND) -> Pin 6.",
+      "notes": "Direct straight-through CAT5e/6 between GoodWe BMS port and Force H2 CAN port."
+    },
+    {
+      "slug": "goodwe-gw15k-et-byd-hvm",
+      "inverter": "goodwe-gw15k-et",
+      "battery": "byd-hvm",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "SolarGo -> Battery: BYD Battery-Box Premium HVM",
+      "batteryDip": "Be Connect Plus -> Select GoodWe ET + HVM module count (4-8 modules for >=200V).",
+      "pinMapping": "CUSTOM PIN-SWAP REQUIRED: BYD Pin 1 -> GoodWe Pin 4 (CAN-H), BYD Pin 2 -> GoodWe Pin 5 (CAN-L), BYD Pin 3 -> GoodWe Pin 6 (GND).",
+      "notes": "HVM supports 50A continuous discharge, unlocking the full 50A battery bus on the GW15K-ET (requires >=4 modules for 204.8V minimum)."
+    },
+    {
+      "slug": "sungrow-sh5-0rs-sungrow-sbr096",
+      "inverter": "sungrow-sh5-0rs",
+      "battery": "sungrow-sbr096",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "iSolarCloud -> Auto-Detect Sungrow SBR",
+      "batteryDip": "No DIP switches. Use supplied orange/green Sungrow COM plug.",
+      "pinMapping": "COM Pin 4 (CAN-H) -> SBR Pin 4 (CAN-H), COM Pin 5 (CAN-L) -> SBR Pin 5 (CAN-L), Pin 6 GND.",
+      "notes": "Native Sungrow single-phase HV system. Ensure DC isolator and COM plug are seated before booting SBR first."
+    },
+    {
+      "slug": "sungrow-sh10rt-sungrow-sbr096",
+      "inverter": "sungrow-sh10rt",
+      "battery": "sungrow-sbr096",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "iSolarCloud -> Auto-Detect Sungrow SBR096",
+      "batteryDip": "No DIP switches. Use factory COM terminal wiring.",
+      "pinMapping": "SH10RT COM Pin 4/5 (CAN-H/L) -> SBR096 Pin 4/5 (CAN-H/L).",
+      "notes": "SBR096 (192V, 30A) delivers ~5.7 kW charge/discharge; expand to SBR128/SBR160 for full 10 kW battery power."
+    },
+    {
+      "slug": "sungrow-sh10rt-byd-hvs",
+      "inverter": "sungrow-sh10rt",
+      "battery": "byd-hvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "terminal_block",
+      "inverterCode": "iSolarCloud -> Battery Type: BYD HVS (SH10RT v112+)",
+      "batteryDip": "Be Connect Plus -> Select Sungrow SH10RT + HVS module count.",
+      "pinMapping": "TERMINAL BLOCK / CROSSOVER: BYD BCU Pin 1 (CAN-H) or Terminal CAN-H -> SH10RT COM Pin 4 (CAN-H); BYD Pin 2 (CAN-L) -> SH10RT COM Pin 5 (CAN-L); GND -> GND.",
+      "notes": "Sungrow SH10RT ships with an 8-pin green COM plug rather than a direct RJ45 socket-strip one end of a patch cable or wire from BYD BCU terminal block."
+    },
+    {
+      "slug": "sungrow-sh10rt-pylontech-force-h2",
+      "inverter": "sungrow-sh10rt",
+      "battery": "pylontech-force-h2",
+      "verdict": "verified_closed_loop",
+      "cableType": "terminal_block",
+      "inverterCode": "iSolarCloud -> Pylontech Force H2 (Firmware >= SAPPHIRE-H_B001)",
+      "batteryDip": "3-4 modules (288V-384V), auto-addressed.",
+      "pinMapping": "Force H2 RJ45 Pin 4 (CAN-H) -> SH10RT COM Pin 4, Force H2 Pin 5 (CAN-L) -> SH10RT COM Pin 5, Pin 6 -> GND.",
+      "notes": "Check SH10RT hardware revision (-V112 vs -20) and update Sungrow firmware via iSolarCloud before pairing Force H2."
+    },
+    {
+      "slug": "solis-s6-eh1p6k-l-plus-pylontech-us5000",
+      "inverter": "solis-s6-eh1p6k-l-plus",
+      "battery": "pylontech-us5000",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Solis LCD -> Battery Select: PYLON",
+      "batteryDip": "ADD DIP 1-4 = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4 (CAN-H), Pin 5 (CAN-L) -> Pin 5 (CAN-L). Note: Solis uses Pin 2 GND whereas Pylontech uses Pin 6 GND (CAN differential pair works cleanly).",
+      "notes": "If CAN Fail occurs on Solis S6, crimp a custom cable leaving only Pins 4 & 5 connected (plus Pin 2->6 GND) to prevent RS485 bus contention."
+    },
+    {
+      "slug": "solis-s6-eh1p6k-l-plus-dyness-a48100",
+      "inverter": "solis-s6-eh1p6k-l-plus",
+      "battery": "dyness-a48100",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Solis LCD -> Battery Select: DYNESS",
+      "batteryDip": "Dyness Master DIP = 0100 (DIP 2 ON).",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5.",
+      "notes": "Verified closed-loop; use 2x A48100 packs to feed the 135A continuous rating of the S6 6K."
+    },
+    {
+      "slug": "solis-s6-eh1p6k-l-plus-pytes-e-box-48100r",
+      "inverter": "solis-s6-eh1p6k-l-plus",
+      "battery": "pytes-e-box-48100r",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Solis LCD -> Battery Select: PYTES or PYLON",
+      "batteryDip": "DIP 1-4 = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5.",
+      "notes": "Smooth closed-loop CAN handshake on Solis S6; set Pytes pack count >= 2 for full 6kW backup discharge."
+    },
+    {
+      "slug": "solis-rhi-5k-48es-5g-pylontech-us3000c",
+      "inverter": "solis-rhi-5k-48es-5g",
+      "battery": "pylontech-us3000c",
+      "verdict": "verified_closed_loop",
+      "cableType": "straight_through",
+      "inverterCode": "Advanced Settings -> Storage Energy Set -> PYLON",
+      "batteryDip": "ADD DIP 1-4 = 0000.",
+      "pinMapping": "Pin 4 (CAN-H) -> Pin 4, Pin 5 (CAN-L) -> Pin 5.",
+      "notes": "Classic UK/EU Solis RHI-5G pairing. Connect Pylontech A/CAN port to Solis BMS port (not Meter port)."
+    },
+    {
+      "slug": "solis-s6-eh3p10k-h-eu-byd-hvs",
+      "inverter": "solis-s6-eh3p10k-h-eu",
+      "battery": "byd-hvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "Solis LCD -> Battery Select: BYD_HV",
+      "batteryDip": "Be Connect Plus -> Select Solis HV + HVS module count.",
+      "pinMapping": "CUSTOM PIN-SWAP REQUIRED: BYD BCU Pin 1 (CAN-H) -> Solis Pin 4 (CAN-H), BYD Pin 2 (CAN-L) -> Solis Pin 5 (CAN-L), BYD Pin 3 (GND) -> Solis Pin 2 (GND).",
+      "notes": "Must swap BYD Pins 1/2 to Solis Pins 4/5 (and Pin 3 to Pin 2 GND) or CAN Fail will lock out battery charging."
+    },
+    {
+      "slug": "huawei-sun2000-5ktl-l1-huawei-luna2000-10-s0",
+      "inverter": "huawei-sun2000-5ktl-l1",
+      "battery": "huawei-luna2000-10-s0",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "FusionSolar App -> Auto-Discovered LUNA2000",
+      "batteryDip": "Zero DIP switches. Wire 4-core shielded comms to COM Pin 4, 5, 7, 8.",
+      "pinMapping": "HUAWEI COM WIRING: LUNA Pin 4 (485A) -> Inverter COM Pin 4 (485A2), LUNA Pin 5 (485B) -> COM Pin 5 (485B2), LUNA Pin 7 (EN+) -> COM Pin 7 (EN+), LUNA Pin 8 (EN-) -> COM Pin 8 (EN-).",
+      "notes": "Uses proprietary RS485 + Enable wakeup loop (not CAN). Ensure EN+ and EN- are connected or LUNA2000 will never wake from standby (Alarm 2064)."
+    },
+    {
+      "slug": "huawei-sun2000-10ktl-m1-huawei-luna2000-10-s0",
+      "inverter": "huawei-sun2000-10ktl-m1",
+      "battery": "huawei-luna2000-10-s0",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "FusionSolar App -> Auto-Discovered LUNA2000",
+      "batteryDip": "Zero DIP switches. Wire 485A2/485B2 and EN+/EN-.",
+      "pinMapping": "LUNA 485A -> M1 COM Pin 4, LUNA 485B -> M1 COM Pin 5, LUNA EN+ -> M1 COM Pin 7, LUNA EN- -> M1 COM Pin 8.",
+      "notes": "LUNA2000 DC-DC power module boosts 400V cells up to the M1's 600-980V DC bus automatically."
+    },
+    {
+      "slug": "victron-easysolar-ii-48-5000-gx-pylontech-us5000",
+      "inverter": "victron-easysolar-ii-48-5000-gx",
+      "battery": "pylontech-us5000",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "Cerbo GX -> VE.Can Port: BMS-Can 500 kbit/s + DVCC ON",
+      "batteryDip": "ADD DIP 1-4 = 0000 on Master pack.",
+      "pinMapping": "VICTRON TYPE-A CABLE REQUIRED: Pylontech Pin 4 (CAN-H) -> Victron Pin 7 (CAN-H), Pylontech Pin 5 (CAN-L) -> Victron Pin 8 (CAN-L), Pylontech Pin 6 (GND) -> Victron Pin 3 (GND). Leave all other pins NC!",
+      "notes": "A straight-through Ethernet cable will NOT work and can cause GX boot faults because Victron puts CAN on Pins 7/8 while Pylontech uses Pins 4/5. Always insert a Victron CAN terminator in the empty BMS-Can port."
+    },
+    {
+      "slug": "victron-easysolar-ii-48-5000-gx-byd-lvs",
+      "inverter": "victron-easysolar-ii-48-5000-gx",
+      "battery": "byd-lvs",
+      "verdict": "verified_closed_loop",
+      "cableType": "custom_crossover",
+      "inverterCode": "GX -> BMS-Can 500 kbit/s + DVCC ON",
+      "batteryDip": "Be Connect 2.0 -> Select Victron Energy.",
+      "pinMapping": "VICTRON TYPE-B CABLE REQUIRED: BYD Pin 1 (CAN-H) -> Victron Pin 7 (CAN-H), BYD Pin 2 (CAN-L) -> Victron Pin 8 (CAN-L), BYD Pin 3 (GND) -> Victron Pin 3 (GND).",
+      "notes": "Requires Victron VE.Can to CAN-bus BMS Type B cable (BYD Pins 1/2/3 mapped to Victron Pins 7/8/3) plus GX terminator."
+    },
+    {
+      "slug": "deye-sun-8k-sg01lp1-byd-hvs",
+      "inverter": "deye-sun-8k-sg01lp1",
+      "battery": "byd-hvs",
+      "verdict": "incompatible_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - Do Not Connect",
+      "batteryDip": "INCOMPATIBLE - Voltage Class Mismatch (48V LV vs 307V HV).",
+      "pinMapping": "Do NOT wire DC or CAN cables. Connecting a 307V HV battery to a 48V LV inverter will cause catastrophic DC bus destruction.",
+      "notes": "Deye SUN-8K-SG01LP1 is strictly a 48V Low-Voltage (40-60V) inverter. Use BYD LVS (48V) with this inverter, or upgrade to Deye SUN-10K-SG01HP3 (HV) for BYD HVS."
+    },
+    {
+      "slug": "deye-sun-10k-sg01hp3-pylontech-us5000",
+      "inverter": "deye-sun-10k-sg01hp3",
+      "battery": "pylontech-us5000",
+      "verdict": "incompatible_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - Voltage Mismatch (160-700V HV vs 48V LV)",
+      "batteryDip": "INCOMPATIBLE - Pylontech US5000 is 48V LV only (cannot be series-stacked for HV).",
+      "pinMapping": "Not compatible. Pylontech US5000 BMS FETs are rated for 48V parallel strings only-never wire US5000 packs in series.",
+      "notes": "For the HV Deye SUN-10K-SG01HP3, use Pylontech Force H2, Dyness Tower T10, or Deye BOS-G instead of 48V US5000 modules."
+    },
+    {
+      "slug": "sungrow-sh10rt-pylontech-us3000c",
+      "inverter": "sungrow-sh10rt",
+      "battery": "pylontech-us3000c",
+      "verdict": "incompatible_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - 150-600V HV Inverter vs 48V LV Battery",
+      "batteryDip": "INCOMPATIBLE - Use Pylontech Force H2 (HV) instead of US3000C (LV).",
+      "pinMapping": "Do not connect. Sungrow SH10RT requires 150-600V DC battery input.",
+      "notes": "US3000C is strictly a 48V rack battery. Sungrow SH10RT requires HV batteries like Sungrow SBR096, BYD HVS, or Pylontech Force H2."
+    },
+    {
+      "slug": "growatt-sph-10000tl3-bh-up-pylontech-us5000",
+      "inverter": "growatt-sph-10000tl3-bh-up",
+      "battery": "pylontech-us5000",
+      "verdict": "incompatible_voltage",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - 100-550V HV Inverter vs 48V LV Battery",
+      "batteryDip": "INCOMPATIBLE - Use Growatt ARK-HV or Pylontech Force H2.",
+      "pinMapping": "Do not connect. Voltage mismatch between HV DC bus and 48V battery.",
+      "notes": "Growatt BH-UP series is high-voltage (100-550V). Use Growatt SPH BL-UP or SPF 5000 ES for 48V Pylontech US5000 packs."
+    },
+    {
+      "slug": "huawei-sun2000-5ktl-l1-byd-hvs",
+      "inverter": "huawei-sun2000-5ktl-l1",
+      "battery": "byd-hvs",
+      "verdict": "incompatible_protocol",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - Proprietary Huawei LUNA2000 Protocol Lock",
+      "batteryDip": "INCOMPATIBLE - Huawei SUN2000-L1 has no CAN bus and rejects BYD BMU.",
+      "pinMapping": "Do not wire. Huawei SUN2000-L1 communicates exclusively over proprietary RS485 + Enable loop with Huawei LUNA2000 (or legacy LG RESU Prime).",
+      "notes": "Even though both are High Voltage, BYD Battery-Box HVS cannot communicate with Huawei SUN2000 inverters."
+    },
+    {
+      "slug": "goodwe-gw10k-et-plus-huawei-luna2000-10-s0",
+      "inverter": "goodwe-gw10k-et-plus",
+      "battery": "huawei-luna2000-10-s0",
+      "verdict": "incompatible_protocol",
+      "cableType": "not_applicable",
+      "inverterCode": "INCOMPATIBLE - Proprietary Huawei BMS Lock",
+      "batteryDip": "INCOMPATIBLE - LUNA2000 requires Huawei SUN2000 EN+/EN- wakeup.",
+      "pinMapping": "Not compatible. LUNA2000 internal DC-DC converter will not close its DC output relays without Huawei FusionSolar handshake.",
+      "notes": "Huawei LUNA2000 batteries are strictly ecosystem-locked to Huawei SUN2000 inverters."
+    }
+  ]
+}
